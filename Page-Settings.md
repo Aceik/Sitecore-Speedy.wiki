@@ -6,4 +6,6 @@ The following settings will be located in the 'Speedy' section on each page.
 | Enable Stylesheet Defer| true/false      | Enable deferred CSS asset technique on this page.   Enable Speedy for this Page must also be true. |
 | Use cookies to detect first pass | true/false      | [read more](https://github.com/Aceik/Sitecore-Speedy/wiki/Page-Speed---First-Pass-Mode) |
 | SpecialCaseCriticalCSS | Text | Allows you to enter CSS styles that will be inlined especially for this page during critical display |
-|Critical View Port Width| 1800 | In [production mode](https://github.com/Aceik/Sitecore-Speedy/wiki/Production-Mode) this will be sent the Critical API.
+|Critical View Port Width| 1800 | In [production mode](https://github.com/Aceik/Sitecore-Speedy/wiki/Production-Mode) this will be sent the Critical API. |
+|Critical View Port Height| 1200 | In [production mode](https://github.com/Aceik/Sitecore-Speedy/wiki/Production-Mode) this will be sent the Critical API. |
+|CSS Fallback Experience Selector| div.contact-us-container, div.myaccount-dropdown | This setting allows us to provide a basic [fallback experience](https://github.com/Aceik/Sitecore-Speedy/wiki/Fallback-Experience) without writing extra JS code. It is a CSS selector.  The DOM elements selected will by hidden and then shown again when deferred asset load completed. 
