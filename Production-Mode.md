@@ -12,3 +12,10 @@
    - It can be easily hosted on a free tier of Azure Webapps.
 
    - The Hosted Node API uses https://www.browserless.io/ which is essentially a service that will run the chromium npm tool.  This is a little difficult to host on Azure at present although has been raised as a feature request in the future. https://www.browserless.io/ has limits on the free APIs so if you need a lot of Critical generation calls you may need to purchase a higher tier.
+
+| Setting Name  | Example Values           | Notes |
+| ------------- |:------------------------:|:-----:|
+| url      | https%3A%2F%2Fwww.australia.com%2F |  This is an encoded URL that Critical will scan to produce a Critical CSS result.  This URL should be publicly accessable or the generation will fail. |
+| width  | 1800      |  Width in pixels that Critical will use to generate the critical viewport CSS for |
+| height | 1100      |  Height in pixels that Critical will use to generate the critical viewport CSS for |
+| fontmap (To be implemented in production mode) |    See /scripts/Critical.json for example JSON      | Critical has issues dealing with Font Paths. So after we have generated with a first pass/run  we inspect the generated Critical CSS.  You can then create an array of values to find and replace invalid paths so that the issue is corrected.    |
