@@ -13,4 +13,4 @@ The fallback experience could be referred to as the following process:
 
 ## First Pass
 
-The above need only happened on the first page load, the first time a user visits your site. [Read More ...](https://github.com/Aceik/Sitecore-Speedy/wiki/Page-Speed---First-Pass-Mode)
+The above need only happen on the first page load, the first time a user visits your site. [Read More ...](https://github.com/Aceik/Sitecore-Speedy/wiki/Page-Speed---First-Pass-Mode)
