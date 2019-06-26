@@ -14,12 +14,10 @@
 
 ### Node Settings  (Standalone Developer Mode)
 
-#### 
-
 All these setting can be found and set in /scripts/Critical.json
 
 | Setting Name  | Example Values           | Notes |
-| ------------- |:------------------------:| -----:|
+| ------------- |:------------------------:|:-----:|
 | itemid      | {B87F9889-A779-4E39-80F7-474E76F25CCA} | This is the ID of the Sitecore page that the critical CSS will be generaed for |
 | host      |  https://mysite.dev.local/ |  Set this to your local development environment URL |
 | api | critical/api/get/      |  This is the API endpoint that the speedy module installs and uses get the page URL from Sitecore belonging to the Item ID that you specify in the 'itemid' setting.      |
