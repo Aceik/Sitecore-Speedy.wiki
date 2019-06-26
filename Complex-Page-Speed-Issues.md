@@ -7,7 +7,9 @@ that these assets are delayed and once they are loaded they each impact the DOM 
 
 So how do we handle this?
 
-a) Hide components/features that require complex Javascript interactions until the Javascript library is ready.  After which we reshow the component. 
+### Flashing
+
+Hide components/features that require complex Javascript interactions until the Javascript library is ready.  After which we reshow the component. 
 
 ### Font Replacement
 
