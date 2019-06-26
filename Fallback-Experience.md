@@ -14,3 +14,30 @@ The fallback experience could be referred to as the following process:
 ## First Pass
 
 The above need only happen on the first page load, the first time a user visits your site. [Read More ...](https://github.com/Aceik/Sitecore-Speedy/wiki/Page-Speed---First-Pass-Mode)
+
+## Where do I add my javascript
+
+\src\Foundation\Speedy\code\Views\Speedy\SpeedyJavascriptLoader.cshtml
+
+`    Speedy.fallbackExperienceBeforeLoad = function () {
+		setTimeout(function () {
+			var el = document.querySelectorAll(Speedy.settings.fallbackHideSelector);
+			if(el)
+				el.forEach(function(item) {
+				  item.style.display = 'none';
+				});
+// BEFORE LOAD -- INSERT YOUR FALLBACK EXPERIENCE CODE HERE
+		}, 100);
+    };
+
+    Speedy.fallbackExperienceAfterLoad = function () {
+		console.log("after load");
+		setTimeout(function () {
+			var el = document.querySelectorAll(Speedy.settings.fallbackHideSelector);
+			if(el)
+				el.forEach(function(item) {
+				  item.style.display = 'unset';
+				});
+// AFTER LOAD -- INSERT YOUR FALLBACK EXPERIENCE CODE HERE
+		}, Speedy.settings.fallBackExperienceDelay);
+    };`
