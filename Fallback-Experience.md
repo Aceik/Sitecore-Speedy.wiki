@@ -19,25 +19,35 @@ The above need only happen on the first page load, the first time a user visits 
 
 \src\Foundation\Speedy\code\Views\Speedy\SpeedyJavascriptLoader.cshtml
 
-`    Speedy.fallbackExperienceBeforeLoad = function () {
-		setTimeout(function () {
-			var el = document.querySelectorAll(Speedy.settings.fallbackHideSelector);
-			if(el)
-				el.forEach(function(item) {
-				  item.style.display = 'none';
-				});
-// BEFORE LOAD -- INSERT YOUR FALLBACK EXPERIENCE CODE HERE
-		}, 100);
-    };
+### Before Deferred Load
+`Speedy.fallbackExperienceBeforeLoad = function () {`
+		`setTimeout(function () {`
 
-    Speedy.fallbackExperienceAfterLoad = function () {
-		console.log("after load");
-		setTimeout(function () {
-			var el = document.querySelectorAll(Speedy.settings.fallbackHideSelector);
-			if(el)
-				el.forEach(function(item) {
-				  item.style.display = 'unset';
-				});
-// AFTER LOAD -- INSERT YOUR FALLBACK EXPERIENCE CODE HERE
-		}, Speedy.settings.fallBackExperienceDelay);
-    };`
+			`var el = document.querySelectorAll(Speedy.settings.fallbackHideSelector);`
+
+			`if(el)`
+				`el.forEach(function(item) {`
+				  `item.style.display = 'none';`
+				`});`
+
+`INSERT YOUR FALLBACK EXPERIENCE CODE HERE`
+
+		`}, 100);`
+`};`
+
+
+### After Deferred Load
+
+`Speedy.fallbackExperienceAfterLoad = function () {`
+
+		`setTimeout(function () {`
+			`var el = document.querySelectorAll(Speedy.settings.fallbackHideSelector);`
+			`if(el)`
+				`el.forEach(function(item) {`
+				  `item.style.display = 'unset';`
+				`});`
+
+`INSERT YOUR FALLBACK EXPERIENCE CODE HERE`
+
+		`}, Speedy.settings.fallBackExperienceDelay);`
+`};`
