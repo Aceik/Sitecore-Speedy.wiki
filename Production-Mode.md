@@ -13,6 +13,8 @@
 
    - The Hosted Node API uses https://www.browserless.io/ which is essentially a service that will run the chromium npm tool.  This is a little difficult to host on Azure at present although has been raised as a feature request in the future. https://www.browserless.io/ has limits on the free APIs so if you need a lot of Critical generation calls you may need to purchase a higher tier.
 
+### Node Settings  (Production Mode)
+
 | Setting Name  | Example Values           | Notes |
 | ------------- |:------------------------:|:-----:|
 | url      | https%3A%2F%2Fwww.australia.com%2F |  This is an encoded URL that Critical will scan to produce a Critical CSS result.  This URL should be publicly accessable or the generation will fail. |
