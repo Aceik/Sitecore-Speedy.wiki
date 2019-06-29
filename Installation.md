@@ -21,6 +21,8 @@ and make it inherit from:
    > /sitecore/templates/Project/Site/Page 
    and make it inherit from _SpeedyPage. 
 
+## Now jump to Usages instructions for [Development](https://github.com/Aceik/Sitecore-Speedy/wiki/Development-Mode) or [Production](https://github.com/Aceik/Sitecore-Speedy/wiki/Production-Mode)
+
 ### Sitecore Package  (Coming Soon)
 	- Download and install the Sitecore Package that corresponds to your SXA/Sitecore version in releases.
 
