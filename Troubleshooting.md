@@ -1,4 +1,4 @@
-### Issue 1: Flashning content when the Deferred stylesheets kick in
+### Issue 1: Flashing content when the Deferred stylesheets kick in
 
 * This can be due to the Critical CSS being slightly different to the CSS that the stylesheets load in later on.
 * Use tip 1, followed by Tip 2 below to identify the offending style in each case. 
