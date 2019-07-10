@@ -31,7 +31,7 @@ Here are some examples from the HabitatHome website that were made to fix some u
         {
             color: #747474!important;
             font-size: 18px!important;
-        	font-family: "Open Sans",Helvetica,Verdana,Tahoma,sans-serif!important;
+            font-family: 'Open Sans',Helvetica,Verdana,Tahoma,sans-serif!important;
             line-height: 1.5!important;
         }
         
