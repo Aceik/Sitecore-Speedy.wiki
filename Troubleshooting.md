@@ -27,28 +27,28 @@ The critical CSS generator isn't perfect. Your likely to have multiple styleshee
 
 Here are some examples from the HabitatHome website that were made to fix some unwanted load issues.
 
-`body.bodyclass
-        {
-            color: #747474!important;
-            font-size: 18px!important;
-            font-family: 'Open Sans',Helvetica,Verdana,Tahoma,sans-serif!important;
-            line-height: 1.5!important;
-        }
+`        body.bodyclass`
+        `{`
+            `color: #747474!important;`
+            `font-size: 18px!important;`
+            `font-family: 'Open Sans',Helvetica,Verdana,Tahoma,sans-serif!important;`
+            `line-height: 1.5!important;`
+        `}`
         
-        .container .full-width-container { float: none;  }
+        `.container .full-width-container { float: none;  }`
         
-        div.promo h3.field-promotext {
-            margin: .25px 0!important;
-        	font-size: 1.5em;
-        	font-weight: bold;
-        	font-family: "ProximaNova",arial,helvetica,sans-serif;
-            color: #50a1ab;
-        }
+`        div.promo h3.field-promotext {`
+            `margin: .25px 0!important;`
+        	`font-size: 1.5em;`
+        	`font-weight: bold;`
+        	`font-family: "ProximaNova",arial,helvetica,sans-serif;`
+            `color: #50a1ab;`
+        `}`
         
-        @media only screen and (min-width: 786px) {
-        	div.promo.container h3.field-promotext p {
-        		font-size: 2em!important;
-        		margin: 0;
-        		color: #1d8c96;
-        	}
-        }`
+        `@media only screen and (min-width: 786px) {`
+        	`div.promo.container h3.field-promotext p {`
+        		`font-size: 2em!important;`
+        		`margin: 0;`
+        		`color: #1d8c96;`
+        	`}`
+        `}`
