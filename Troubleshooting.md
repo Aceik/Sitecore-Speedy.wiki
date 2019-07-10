@@ -37,18 +37,19 @@ body.bodyclass
 
 .container .full-width-container { float: none;  }
 
-div.promo h3.field-promotext {
+`div.promo h3.field-promotext {
     margin: .25px 0!important;
 	font-size: 1.5em;
 	font-weight: bold;
 	font-family: "ProximaNova",arial,helvetica,sans-serif;
     color: #50a1ab;
 }
+`
 
-@media only screen and (min-width: 786px) {
+`@media only screen and (min-width: 786px) {
 	div.promo.container h3.field-promotext p {
 		font-size: 2em!important;
 		margin: 0;
 		color: #1d8c96;
 	}
-}
+}`
