@@ -27,15 +27,15 @@ The critical CSS generator isn't perfect. Your likely to have multiple styleshee
 
 Here are some examples from the HabitatHome website that were made to fix some unwanted load issues.
 
-body.bodyclass
+`body.bodyclass
 {
     color: #747474!important;
     font-size: 18px!important;
 	font-family: "Open Sans",Helvetica,Verdana,Tahoma,sans-serif!important;
     line-height: 1.5!important;
-}
+}`
 
-.container .full-width-container { float: none;  }
+`.container .full-width-container { float: none;  }`
 
 `div.promo h3.field-promotext {
     margin: .25px 0!important;
