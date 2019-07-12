@@ -9,9 +9,11 @@ So how do we handle this?
 
 ### Flashing
 
-Hide components/features that require complex Javascript interactions until the Javascript library is ready.  After which we reshow the component. 
+Hide components/features that require complex Javascript interactions until the Javascript library is ready.  After which we reshow the component.  [Read more about how to implement](https://github.com/Aceik/Sitecore-Speedy/wiki/11---Fallback-Experience)
 
 ### Font Replacement
 
 It seems that critical npm has some issues with font paths. The critical node script in this repository does have a feature to fix this.
 
+[See the fontmap setting in development mode](https://github.com/Aceik/Sitecore-Speedy/wiki/08---Development-Mode)
+[See fontmap setting in production mode](https://github.com/Aceik/Sitecore-Speedy/wiki/09---Production-Mode)
