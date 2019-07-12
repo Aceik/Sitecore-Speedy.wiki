@@ -14,7 +14,9 @@ At the end of the day what your trying to achieve is something like this:
 
 This module has some options available for tweaking and retesting. 
 
-* Defer JS Load For Milliseconds (global settings)
-* Defer CSS Load For Milliseconds (global settings)
-* Defer Fallback Load For Milliseconds (global settings)
-* CSS Fallback Experience Selector  (on each page)
+* Defer JS Load For Milliseconds [global settings](https://github.com/Aceik/Sitecore-Speedy/wiki/06---Global-Settings)
+* Defer CSS Load For Milliseconds [global settings](https://github.com/Aceik/Sitecore-Speedy/wiki/06---Global-Settings)
+* Defer Fallback Load For Milliseconds [global settings](https://github.com/Aceik/Sitecore-Speedy/wiki/06---Global-Settings)
+* CSS Fallback Experience Selector  [pagesettings](https://github.com/Aceik/Sitecore-Speedy/wiki/07---Page-Settings)
+
+If you experience flashing or jumping content after page load, [see our tips on](https://github.com/Aceik/Sitecore-Speedy/wiki/12---Troubleshooting) dealing with Critical display issues. 
