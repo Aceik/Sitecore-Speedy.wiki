@@ -10,7 +10,7 @@ At the end of the day what your trying to achieve is something like this:
 
 - After loading resources begin to show DOM object that require all the javascript to be loaded and parsed by the browser. These resources are original hidden using Vanilla JS and are now made visible. (Fallback Experience)
 
-##### NOTE:  Javascript by far has the most impact on this whole process as it is the most expensive asset a users browser will download, parse (code parse) and ultimately run. [Read More](https://github.com/Aceik/Sitecore-Speedy/wiki/Deferred-Javascript)
+##### NOTE:  Javascript by far has the most impact on this whole process as it is the most expensive asset a users browser will download, parse (code parse) and ultimately run. [Read More](https://github.com/Aceik/Sitecore-Speedy/wiki/Extra-Info------Deferred-Javascript)
 
 This module has some options available for tweaking and retesting. 
 
