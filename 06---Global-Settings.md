@@ -10,4 +10,5 @@ The following settings will be installed at the following location: /sitecore/sy
 | ShouldRegenerateOnEverySaveEvent  | true/false      |  Generate critical on save of each page. Critical must be enabled on a page for this to kick in. **Use with caution.** |
 | ShouldGenerateOnScheduledTask  | true/false      |  Attempt to generate critical on scheduled Task. Critical must be enabled on a page for this to kick in. The Configuration Role for the server must be set to ContentManagement OR ContentDelivery |
 | RemoteFontMap | JSON (See /scripts/Critical.json for example JSON) | On a production environment (Configuration Role = CM or CD) this setting provides a set of find and replace values in order to correct the Fonts issue. See /scripts/Critical.json for example JSON  |
-
+| DefaultCriticalWidth | pixels | If no width for the critical generation is specified for an individual Item, this global setting will be used instead.  |
+| DefaultCriticalHeight | pixels | If no height for the critical generation is specified for an individual Item, this global setting will be used instead.  |
