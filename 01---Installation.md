@@ -23,6 +23,6 @@ and make it inherit from:
 
 ## Now jump to Usages instructions for [Development](https://github.com/Aceik/Sitecore-Speedy/wiki/Development-Mode) or [Production](https://github.com/Aceik/Sitecore-Speedy/wiki/Production-Mode)
 
-### Sitecore Package  (Coming Soon)
+### Sitecore Package
 	- Download and install the Sitecore Package that corresponds to your SXA/Sitecore version in releases.
 
