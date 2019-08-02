@@ -1,11 +1,13 @@
-### From Helix Source (Assumes Unicorn already installed)
 
-### Sitecore Package
+ 
+## Step 1: Sitecore Package
 Download and install the Sitecore Package that corresponds to your SXA/Sitecore version in releases.
 
 **Jump to Step 2 if installing via the package.**
 
-## Step 1: (Source Code Publish and Sync) 
+
+## Step 1b: (Source Code Publish and Sync) 
+### From Helix Source (Assumes Unicorn already installed)
 - Incorporate the module into your Foundation layer and VS solution
 - Publish project to your running IIS site or deploy via CI/CD
 - Run unicorn sync for the module Foundation Speedy
