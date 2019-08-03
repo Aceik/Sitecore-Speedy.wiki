@@ -3,19 +3,6 @@
 ## Step 1: Sitecore Package
 Download and install the Sitecore Package that corresponds to your SXA/Sitecore version in releases.
 
-**Jump to Step 2 if installing via the package.**
-
-
-## Step 1b: (Source Code Publish and Sync) 
-### From Helix Source (Assumes Unicorn already installed)
-- Incorporate the module into your Foundation layer and VS solution
-- Publish project to your running IIS site or deploy via CI/CD
-- Run unicorn sync for the module Foundation Speedy
-  
-   * Templates will be installed here: /sitecore/templates/Foundation/Speedy/
-   * A global settings file is installed here:  /sitecore/system/Settings/Foundation/Speedy/Speedy Global Settings
-   * A new SXA Layout will be installed here: /sitecore/layout/Layouts/Foundation/Speedy/MVC/MVC Layout Page Speed
-
 ## Step 2: Update SXA Templates
 
 - Update your SXA page template (most likely in Project Layer of Helix) so that it includes the new base _SpeedyPage base template.
