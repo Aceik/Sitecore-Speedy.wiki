@@ -9,4 +9,4 @@
    * A global settings file is installed here:  /sitecore/system/Settings/Foundation/Speedy/Speedy Global Settings
    * A new SXA Layout will be installed here: /sitecore/layout/Layouts/Foundation/Speedy/MVC/MVC Layout Page Speed
 
-Once installed move onto Step 2.  Template setup. 
+Once installed move onto  [Step 2.](https://github.com/Aceik/Sitecore-Speedy/wiki/00-Installation-Via-Sitecore-Package)
