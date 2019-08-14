@@ -15,6 +15,6 @@ and make it inherit from:
    > /sitecore/templates/Project/Site/Page 
    and make it inherit from _SpeedyPage. 
 
-## Now jump to Usages instructions for [Development](https://github.com/Aceik/Sitecore-Speedy/wiki/Development-Mode) or [Production](https://github.com/Aceik/Sitecore-Speedy/wiki/Production-Mode)
+## Now jump to Usages instructions for [Development](https://github.com/Aceik/Sitecore-Speedy/wiki/08---Development-Mode) or [Production](https://github.com/Aceik/Sitecore-Speedy/wiki/09---Production-Mode)
 
 
