@@ -5,7 +5,8 @@
 ## Step 1: Install the Sitecore Package
 Download and install the Sitecore Package that corresponds to your SXA/Sitecore version in releases.
 
-## Step 2: Update SXA Templates (Optional - Only if you didn't select Overwrite during package install)
+## Step 2: Update SXA Templates (Optional)
+- Only if you didn't select Overwrite during package install)
 
 - Update your SXA page template (most likely in Project Layer of Helix) so that it includes the new base _SpeedyPage base template.
 - You may choose to add Speedy techniques to only the homepage in which case you could:
