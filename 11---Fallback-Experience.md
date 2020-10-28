@@ -1,4 +1,6 @@
-From V10 onwards for desktop devices we don't delay CSS and JS loading. For Mobile devices we delay these resource and provide a loading splash option during this time. 
+From V10 onwards for desktop devices we don't delay CSS and JS loading. The lighthouse algorithm doesn't care as much about asset deferral for desktop as compared to mobile devices. 
+
+For Mobile devices we delay these resource and provide a loading splash option during this time. 
 
 ***
 
