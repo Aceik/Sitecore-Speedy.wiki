@@ -2,7 +2,7 @@
 
 [Installation Video Link To Youtube](https://www.youtube.com/watch?v=8q4BTHYBsMI)
  
-## Step 1: Sitecore Package
+## Step 1: Install the Sitecore Package
 Download and install the Sitecore Package that corresponds to your SXA/Sitecore version in releases.
 
 ## Step 2: Update SXA Templates (Optional - Only if you didn't select Overwrite during package install)
@@ -17,9 +17,10 @@ and make it inherit from:
    > /sitecore/templates/Project/Site/Page 
    and make it inherit from _SpeedyPage. 
 
-## Step 4: Make your page use the "MVC Layout Page Speed" Layout. 
+## Step 4: Switch Layouts
+Make your page use the "MVC Layout Page Speed" Layout. 
 
-## Step 3: 
+## Step 3: Enable Speedy Per Page
 Enable Speedy via the "Speedy" Tab and the "Enable Speedy for this page" checkbox
 
 
