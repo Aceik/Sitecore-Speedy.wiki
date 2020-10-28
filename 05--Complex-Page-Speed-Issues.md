@@ -7,11 +7,11 @@ that these assets are delayed and once they are loaded they each impact the DOM 
 
 So how do we handle this?
 
-### Flashing
+### Flashing **(Less of a problem in V10 and later)**
 
 Hide components/features that require complex Javascript interactions until the Javascript library is ready.  After which we reshow the component.  [Read more about how to implement](https://github.com/Aceik/Sitecore-Speedy/wiki/11---Fallback-Experience)
 
-### Font Replacement
+### Font Replacement **(not available in V10 and later)**
 
 It seems that critical npm has some issues with font paths. The critical node script in this repository does have a feature to fix this.
 
