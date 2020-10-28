@@ -1,3 +1,7 @@
+From V10 onwards for desktop devices we don't delay CSS and JS loading. For Mobile devices we delay these resource and provide a loading splash option during this time. 
+
+***
+
 Deferring all JS and CSS can cause some visual issues that we need to adjust while loading is waiting or taking place. 
 
 The fallback experience could be referred to as the following process:
