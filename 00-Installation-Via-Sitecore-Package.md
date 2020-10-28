@@ -1,3 +1,5 @@
+For versions before V10 please [jump to this page.](https://github.com/Aceik/Sitecore-Speedy/wiki/00-Installation-Via-Sitecore-Package---Pre-V10)
+
 # Installation Instructions for V10
 
 [Installation Video Link To Youtube](https://www.youtube.com/watch?v=8q4BTHYBsMI)
