@@ -1,5 +1,11 @@
 For versions before V10 please [jump to this page.](https://github.com/Aceik/Sitecore-Speedy/wiki/00-Installation-Via-Sitecore-Package---Pre-V10)
 
+# Prerequisites
+We recommend you look into implementing the following before proceeding with Speedy. 
+- [WEBP image compression](https://blog.cloudflare.com/a-very-webp-new-year-from-cloudflare/) 
+- Image Lazy Loading
+- [GZIP Compression](https://wordpress.com/post/aceik.com.au/5973)
+
 # Installation Instructions for V10
 
 [Installation Video Link To Youtube](https://www.youtube.com/watch?v=8q4BTHYBsMI)
