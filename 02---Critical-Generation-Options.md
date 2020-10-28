@@ -1,3 +1,7 @@
+The following documentation is not relevant for versions v10 and later. 
+
+***
+
 In order to grab the critical CSS for the viewport, we use an NPM tool.  https://www.npmjs.com/package/critical
 
 Included in this repository are two scripts, one that can be hosted and one that can be run on a local development environment by developers. 
