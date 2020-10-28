@@ -1,3 +1,7 @@
+The following documentation is **not** relevant **for versions v10 and later.** From V10 onwards the same installation process can be used for all environments.
+
+***
+
    - For production the process of generation critical can be automated. As your application is likely public facing it will likely have a public URL that can be used by another application to ready the HTML/CSS and generate that critical for any page on your website.
    - We achieve this via a OnSave event in Sitecore that will restore the Critical HTML on the item when that Item is saved.
 
