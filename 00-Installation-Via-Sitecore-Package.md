@@ -21,9 +21,10 @@ and make it inherit from:
    and make it inherit from _SpeedyPage. 
 
 ## Step 4: Switch Layouts
-Make your page use the "MVC Layout Page Speed" Layout. 
+- Make a new version of the item, so that you can roll back if needed.
+- Make your page use the "MVC Layout Page Speed" Layout. 
 
 ## Step 3: Enable Speedy Per Page
-Enable Speedy via the "Speedy" Tab and the "Enable Speedy for this page" checkbox
+- Enable Speedy via the "Speedy" Tab and the "Enable Speedy for this page" checkbox
 
 
