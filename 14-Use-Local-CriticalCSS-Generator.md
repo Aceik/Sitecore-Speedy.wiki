@@ -1,4 +1,8 @@
-**_Available in 9.3 and later version of Speedy.**
+From V10 onwards this is not supported. 
+
+***
+
+**_Available in the 9.3 version of Speedy.**
 
 * Use the main.js in the scripts folder to run as local CriticalCSS Generator (node application), Follow the below instructions
 * Default port that the main.js is setup is 3000. It can be updated in critical.json in the scripts folder.
