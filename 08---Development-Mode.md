@@ -1,4 +1,8 @@
- For development mode you can find the critical generation node script in /scripts/Critical.js
+The following documentation is **not** relevant **for versions v10 and later.**
+
+***
+ 
+For development mode you can find the critical generation node script in /scripts/Critical.js
 
    - On the command line run "npm install" in the folder \src\Foundation\Speedy\code\ of this repository once checked out.
    - Update the setting file \src\Foundation\Speedy\code\Scripts\Critical.json
