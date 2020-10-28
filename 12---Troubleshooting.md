@@ -1,3 +1,7 @@
+From V10 onwards the issues mentioned below are less of a problem due to the bulk load of all css into the critical block. 
+
+***
+
 # Issue 1: Flashing, expanding and moving content when the Deferred stylesheets kick in. 
 
 The critical CSS generator isn't perfect. Your likely to have multiple stylesheets competing for stylesheet priority. As a result, some tweaks need to be made if you hit major loading issues.  
